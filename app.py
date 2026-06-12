@@ -12,7 +12,7 @@ st.markdown("""
     h1 { color: #1E88E5; text-align: center; font-size: 24px !important; }
     .stButton>button { width: 100%; border-radius: 10px; font-weight: bold; }
     </style>
-    """, unsafe_import_encoded=True)
+    """, unsafe_allow_html=True)
 
 st.title("🏓 탁구 복식 대진표 생성기")
 st.write("청팀과 백팀의 인원과 이름을 입력하면 중복을 최소화한 복식 대진표를 짜 드립니다.")
